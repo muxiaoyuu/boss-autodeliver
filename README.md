@@ -2,7 +2,25 @@
 
 基于 Tampermonkey（油猴）的 BOSS 直聘网页版自动沟通脚本。在职位列表页按多维条件智能筛选，自动与符合要求的 HR 发起沟通。按大版本迭代，每个版本独立成文件，可按需选用。
 
+**仓库地址**：https://github.com/muxiaoyuu/boss-autodeliver
+
 > ⚠️ 仅供学习交流使用。自动化操作可能触发平台风控，请自行评估账号风险，理性使用。
+
+---
+
+## 一键安装（Tampermonkey）
+
+从 Raw 链接直接安装（浏览器需已装 Tampermonkey）：
+
+| 版本 | 安装链接 |
+|---|---|
+| **5.1（推荐）** | [boss直聘投递5.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%925.0.user.js) |
+| 4.0 | [boss直聘投递4.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%924.0.user.js) |
+| 3.0 | [boss直聘投递3.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%923.0.user.js) |
+| 2.0 | [boss直聘投递2.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%922.0.user.js) |
+| 1.0 | [boss直聘投递1.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%921.0.user.js) |
+
+也可在仓库页面点对应文件 → Raw → 全选复制 → 粘贴到 Tampermonkey 新建脚本中保存。
 
 ---
 

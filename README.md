@@ -14,7 +14,8 @@
 
 | 版本 | 安装链接 |
 |---|---|
-| **5.1（推荐）** | [boss直聘投递5.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%925.0.user.js) |
+| **5.1 识别增强版（推荐）** | [boss直聘投递5.1.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%925.1.user.js) |
+| 5.0 | [boss直聘投递5.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%925.0.user.js) |
 | 4.0 | [boss直聘投递4.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%924.0.user.js) |
 | 3.0 | [boss直聘投递3.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%923.0.user.js) |
 | 2.0 | [boss直聘投递2.0.user.js](https://raw.githubusercontent.com/muxiaoyuu/boss-autodeliver/main/boss%E7%9B%B4%E8%81%98%E6%8A%95%E9%80%922.0.user.js) |
@@ -32,9 +33,12 @@
 | 2.0 | `boss直聘投递2.0.user.js` | 新增 HR 活跃度、学历、工作经验三级级联筛选 |
 | 3.0 | `boss直聘投递3.0.user.js` | 新增薪资范围筛选 + 随机投递间隔；破解 BOSS 薪资字体加密 |
 | 4.0 | `boss直聘投递4.0.user.js` | 新增城市筛选、职位标题关键词（白名单）与排除词（黑名单） |
-| **5.1** | `boss直聘投递5.0.user.js` | **最新完整版**：多维筛选、职位描述识别、面试方式筛选、挂后台、刷新保持记录、配置复制/粘贴、面板最小化；兼容 `/web/geek/jobs` 页面 |
+| 5.0 | `boss直聘投递5.0.user.js` | 多维筛选、职位描述/面试方式筛选、挂后台、刷新保持记录、配置复制/粘贴、面板最小化；兼容 `/web/geek/jobs` 页面 |
+| **5.1** | `boss直聘投递5.1.user.js` | **推荐·识别增强版**：硬编码薪资解密（更准）、详情容器打分定位、描述正文精准截断、修复「只识别1个卡片」问题；**不含 AI 功能**，纯本地运行 |
 
-**推荐使用 `boss直聘投递5.0.user.js`**（当前版本 5.1），功能最全。各版本面板会同时插入页面，请在篡改猴中**只启用一个**。
+**推荐使用 `boss直聘投递5.1.user.js`**（识别增强版，无 AI、无需 API Key）。各版本面板会同时插入页面，请在篡改猴中**只启用一个**。
+
+> 💡 需要 AI 智能匹配 / 打招呼语 / 聊天回复等功能？这些在 6.x 版本中提供（自连大模型 API）。
 
 ---
 
@@ -117,7 +121,8 @@
 ├── boss直聘投递2.0.user.js   # +活跃/学历/经验筛选
 ├── boss直聘投递3.0.user.js   # +薪资筛选+字体破解+随机间隔
 ├── boss直聘投递4.0.user.js   # +城市筛选+标题关键词黑白名单
-└── boss直聘投递5.0.user.js   # +描述筛选+面试方式+挂后台+记录+配置导入导出
+├── boss直聘投递5.0.user.js   # +描述筛选+面试方式+挂后台+记录+配置导入导出
+└── boss直聘投递5.1.user.js   # 识别增强版（硬编码薪资解密+详情定位+描述截断，无AI）推荐
 ```
 
 ---
